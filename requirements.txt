@@ -4,3 +4,4 @@ pyTelegramBotAPI
 Flask
 psutil
 gunicorn
+uvicorn
