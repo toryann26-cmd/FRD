@@ -1,7 +1,0 @@
-python-telegram-bot
-requests
-pyTelegramBotAPI
-Flask
-psutil
-gunicorn
-uvicorn
