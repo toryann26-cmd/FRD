@@ -1,0 +1,8 @@
+{
+  "name": "wpbot",
+  "version": "1.0.0",
+  "main": "wp.js",
+  "scripts": {
+    "start": "node wp.js"
+  }
+}
